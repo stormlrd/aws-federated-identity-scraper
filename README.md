@@ -1,5 +1,7 @@
 # aws-federated-identity-scraper
 
+[![Support this project on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/silentimperium)
+
 This script will **scrape** your roles from AWS Identity Center and create a AWS CLI v2 config file of each account / role as a profile for you. The script filters out roles containing "ReadOnly" or "Catalog" and generates both AWS CLI and Steampipe configurations.
 
 # Usage:
